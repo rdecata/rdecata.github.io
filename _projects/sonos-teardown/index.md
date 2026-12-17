@@ -41,7 +41,7 @@ Here is the UAV modeled in AVL in its 6 foot and 10 foot wing configurations.
 # Part Designs:
 
 ## **Control Surface Gear Mechanism:**
-{% include image-gallery.html images="CS Gear ASSM.png"  %}
+{% include image-gallery.html images="CS Gear ASSM.png, CS Gear ASSM Closeup.png"  %}
 Above is the control surface gear mechanism developed to allow internal actuation of the ailerons, improving aerodynamic efficiency of STAR. After calculating potential aerodynamic forces acting upon the ailerons and considering a factor of safety of ~2, the MG995 servo was chosen to supply sufficient torque for complete actuation. Gears mounting to the servo and to the aileron were 3D printed along with servo housing for mounting purposes. A GT2 belt was chosen to drive the mechanism.
 
 ## **Aileron Gear:**
