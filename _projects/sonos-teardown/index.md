@@ -41,14 +41,16 @@ Here is the UAV modeled in AVL in its 6 foot and 10 foot wing configurations.
 # Part Designs:
 
 ## **Control Surface Gear Mechanism:**
+{% include image-gallery.html images="CS Gear ASSM.png"  %}
+Above is the control surface gear mechanism developed to allow internal actuation of the ailerons, improving aerodynamic efficiency of STAR. After calculating potential aerodynamic forces acting upon the ailerons and considering a factor of safety of ~2, the MG995 servo was chosen to supply sufficient torque for complete actuation. Gears mounting to the servo and to the aileron were 3D printed along with servo housing for mounting purposes. A GT2 belt was chosen to drive the mechanism.
 
+## **Aileron Gear:**
+{% include image-gallery.html images="CS Gear.png"   %}
+The aileron gear was designed to fit in between the manufactured aileron ribs with a 0.1mm tolerance on both ends, which allowed the gear to be epoxied into the aileron. It was 3D printed out of acrylonitrile styrene acrylate (ASA) filament for its robust durability and weather resistances, such as UV radiation and temperature.
 
-
-# **Aileron Gear:**
-
-# Servo Gear:
-
-
+## Servo Gear:
+{% include image-gallery.html images="Servo Gear ISO.png, Servo Gear Side.png"   %} 
+Similarly to the aileron gear, the servo gear was 3D printed out of ASA filament and had similar tolerances. A counterbore hole was added to allow for the servo screw to securely hold the gear in place.
 
 
 
