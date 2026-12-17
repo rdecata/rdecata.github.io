@@ -15,7 +15,7 @@ title: Roberto De Cataldo's Portfolio # This is what shows up in the tab of the 
 name: Roberto De Cataldo
 headline: Aspiring Aerospace Engineer
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  Aerospace engineering graduate with hands-on experience in structural design, manufacturing, and systems analysis across aviation, research, and civil engineering environments.
+  Aerospace engineering graduate with hands-on experience in structural design, manufacturing, and systems analysis across aviation, research, and other engineering disciplines.
   Proven track record of applying CAD tools and cross-functional collaboration to deliver design improvements in industry settings.
   Pursuing an M.S. in Aerospace Engineering with a focus on advancing technical depth in structural design, analysis, and in engineering design optimization.
 
@@ -51,21 +51,19 @@ skills:
     - Solidworks
     - Onshape
     - Fusion 360 (Autodesk)
-    - Ansys Mechanical 
   - category: Industry Softwares
     tools:
     - MATLAB
+    - MATLAB Simulink
     - Siemens Teamcenter
   - category: Prototyping
     tools:
     - SLA
     - CNC
     - FDM
-    - Breadboarding for circuit testing
   - category: Design Standards / Practices
     tools:
     - GD&T ASME Y14
-    - ISO fits and tolerances
     - FTA
   - category: Problem Solving / Risk Management
     tools:
